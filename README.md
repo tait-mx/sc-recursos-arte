@@ -10,7 +10,7 @@ El objetivo de este espacio es garantizar que los alumnos cuenten con un entorno
 ## 🛠️ Contenido del Repositorio
 
 
-* **`INSTALACION.md`**: Guía paso a paso para configurar SuperCollider en **Ubuntu (Linux)**, **Windows** y **macOS**.
+* **`instalacion.md`**: Guía paso a paso para configurar SuperCollider en **Ubuntu (Linux)**, **Windows** y **macOS**.
 * **`/templates`**: Estructuras de código base para síntesis aditiva, sustractiva y diccionarios de control.
 
 ---
@@ -27,7 +27,7 @@ Este repositorio sirve como "núcleo" para los siguientes programas académicos.
 
 ## 🚀 Cómo usar este repositorio
 
-1.  **Instalación**: Sigue los pasos descritos en [INSTALACION.md](./INSTALACION.md) según tu sistema operativo.
+1.  **Instalación**: Sigue los pasos descritos en [instalacion.md](./instalacion.md) según tu sistema operativo.
 
 ---
 
