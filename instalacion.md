@@ -49,6 +49,7 @@ Quarks.install("Arduino");   // Vital para el curso de Instrumentos Híbridos
 Una vez instalado, ejecuta este código para probar que el audio funcionan
 
 Supercollider
+s.boot
 { SinOsc.ar(440, 0, 0.2) }.play;
 
 Notas para el Alumno
