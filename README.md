@@ -10,7 +10,7 @@ El objetivo de este espacio es garantizar que los alumnos cuenten con un entorno
 ## 🛠️ Contenido del Repositorio
 
 
-* **`instalacion.md`**: Guía paso a paso para configurar SuperCollider en **Ubuntu (Linux)**, **Windows** y **macOS**.
+* **[instalacion.md](./instalacion.md)**: Guía paso a paso para configurar SuperCollider en **Ubuntu (Linux)**, **Windows** y **macOS**.
 * **`/templates`**: Estructuras de código base para síntesis aditiva, sustractiva y diccionarios de control.
 
 ---
